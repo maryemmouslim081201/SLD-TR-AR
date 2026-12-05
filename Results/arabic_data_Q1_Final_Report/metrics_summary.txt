@@ -1,0 +1,6 @@
+Evaluation for: arabic_data
+Accuracy: 0.956469
+Balanced Acc: 0.957594
+Kappa: 0.955050
+Macro F1: 0.957015
+Weighted F1: 0.956334

@@ -1,0 +1,6 @@
+Evaluation for: turkish_data
+Accuracy: 0.996943
+Balanced Acc: 0.996210
+Kappa: 0.996819
+Macro F1: 0.996210
+Weighted F1: 0.996943
